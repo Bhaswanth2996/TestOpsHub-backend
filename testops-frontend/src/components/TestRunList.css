@@ -1,0 +1,130 @@
+/* Container */
+.test-run-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Heading */
+.test-run-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* Form */
+.test-run-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.test-run-form input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 180px;
+  transition: 0.3s;
+}
+
+.test-run-form input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.test-run-form button {
+  padding: 10px 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.test-run-form button:hover {
+  background: #0056b3;
+}
+
+/* List */
+.test-run-list {
+  list-style: none;
+  padding: 0;
+}
+
+.test-run-list li {
+  background: #ffffff;
+  margin: 10px 0;
+  padding: 12px 18px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s ease;
+  border: 1px solid #eee;
+}
+
+.test-run-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Buttons for Edit/Delete */
+.test-run-list button {
+  margin-left: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.test-run-list button:hover {
+  opacity: 0.8;
+}
+
+.test-run-list button:nth-child(2) {
+  background: #ffc107;
+  color: white;
+}
+
+.test-run-list button:nth-child(3) {
+  background: #dc3545;
+  color: white;
+}
+
+/* Loading and Messages */
+.loading {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #555;
+}
+
+.error-message {
+  color: #dc3545;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.success-message {
+  color: #28a745;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* Editable Inputs */
+.test-run-list input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 120px;
+}
